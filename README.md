@@ -100,25 +100,17 @@ A supply-chain decision-support prototype focused on operational visibility and 
 
 
 
+
 ## 🐍 My Contribution Snake
 
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/aswathi603/aswathi603/output/github-contribution-grid-snake-dark.gif"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/aswathi603/aswathi603/output/github-contribution-grid-snake.gif"
-    />
-    <img
-      alt="Animated GitHub contribution snake"
-      src="https://raw.githubusercontent.com/aswathi603/aswathi603/output/github-contribution-grid-snake.gif"
-      width="100%"
-    />
-  </picture>
-</div>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/aswathi603/aswathi603/output/github-contribution-grid-snake.gif"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
 
 
 
