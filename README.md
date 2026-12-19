@@ -99,11 +99,17 @@ A supply-chain decision-support prototype focused on operational visibility and 
 
 </div>
 
-## 🐍 Contribution Graph
+
+## 🐍 My Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/aswathi603/aswathi603/output/github-contribution-grid-snake.svg" alt="Animated contribution graph" />
+  <img
+    src="https://raw.githubusercontent.com/aswathi603/aswathi603/output/github-contribution-grid-snake.gif"
+    alt="Animated GitHub contribution snake"
+    width="100%"
+  />
 </div>
+
 
 ## 🤝 Let's Connect
 
