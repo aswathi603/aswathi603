@@ -95,7 +95,6 @@ A supply-chain decision-support prototype focused on operational visibility and 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=aswathi603&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Aswathi's GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aswathi603&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=aswathi603&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
 </div>
 
